@@ -1,0 +1,1252 @@
+<html lang="ru" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Регина Уразова — эксперт по оптимизации бизнес-процессов и управлению эффективностью</title>
+<meta name="description" content="Помогаю компаниям устранять потери, повышать управляемость и находить точки роста прибыли через системный анализ, автоматизацию и управленческую аналитику.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#0E1512',
+          ink2: '#16211C',
+          ink3: '#1E2C26',
+          paper: '#F6F3EC',
+          sand: '#E7E0D2',
+          copper: '#C0602B',
+          copperL: '#DD8148',
+          moss: '#2E5A48',
+          mossL: '#3F7A62',
+          clay: '#8A6A4F'
+        },
+        fontFamily: {
+          display: ['Manrope', 'system-ui', 'sans-serif'],
+          sans: ['Inter', 'system-ui', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+<style>
+  :root{
+    --ink:#0E1512; --paper:#F6F3EC; --sand:#E7E0D2; --copper:#C0602B; --moss:#2E5A48;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  *{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4,.font-display{font-family:'Manrope',sans-serif}
+  ::selection{background:var(--copper);color:#fff}
+
+  /* ---------- Reveal ---------- */
+  .js .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0ms)}
+  .js .reveal.in{opacity:1;transform:none}
+  .js .reveal-x{opacity:0;transform:translateX(-24px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0ms)}
+  .js .reveal-x.in{opacity:1;transform:none}
+
+  /* ---------- Hero kinetic type ---------- */
+  .word{display:inline-block;overflow:hidden;vertical-align:bottom}
+  .word > span{display:inline-block;transform:translateY(105%) rotate(3deg);opacity:0;filter:blur(6px);
+    animation:wordIn .95s var(--ease) forwards;animation-delay:var(--wd,0ms)}
+  @keyframes wordIn{to{transform:none;opacity:1;filter:blur(0)}}
+  .sweep{position:relative;display:inline-block}
+  .sweep::after{content:"";position:absolute;inset:-6px -12px;pointer-events:none;
+    background:linear-gradient(100deg,transparent 20%,rgba(221,129,72,.28) 45%,rgba(255,255,255,.16) 52%,transparent 78%);
+    transform:translateX(-130%);animation:sweep 3.4s var(--ease) 1.1s 2 forwards}
+  @keyframes sweep{to{transform:translateX(130%)}}
+
+  /* ---------- Grid backdrop ---------- */
+  .gridbg{background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px}
+  .gridbg-light{background-image:linear-gradient(rgba(14,21,18,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(14,21,18,.05) 1px,transparent 1px);background-size:56px 56px}
+
+  .spot{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .6s ease;
+    background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(221,129,72,.16),transparent 65%)}
+  .hero:hover .spot{opacity:1}
+
+  /* ---------- Floating chips ---------- */
+  .float{animation:float 7s ease-in-out infinite}
+  .float.d1{animation-delay:-2.4s}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+  .spin{animation:spin 26s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- Masked image reveal ---------- */
+  .mask-rev{clip-path:inset(0 0 100% 0);transition:clip-path 1.25s var(--ease)}
+  .mask-rev.in{clip-path:inset(0 0 0% 0)}
+
+  /* ---------- Marquee ---------- */
+  .marquee{display:flex;width:max-content;animation:marq 38s linear infinite}
+  .marquee:hover{animation-play-state:paused}
+  @keyframes marq{to{transform:translateX(-50%)}}
+
+  /* ---------- Cards ---------- */
+  .card{position:relative;background:#fff;border:1px solid rgba(14,21,18,.08);border-radius:20px;
+    transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .4s ease;overflow:hidden}
+  .card:hover{transform:translateY(-6px);box-shadow:0 26px 60px -30px rgba(14,21,18,.42);border-color:rgba(192,96,43,.35)}
+  .card::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--copper),#DD8148);transition:width .7s var(--ease)}
+  .card:hover::before{width:100%}
+
+  .ico path,.ico circle,.ico rect,.ico line,.ico polyline{stroke-dasharray:var(--len,220);stroke-dashoffset:var(--len,220);transition:stroke-dashoffset 1.4s var(--ease) .15s}
+  .in .ico path,.in .ico circle,.in .ico rect,.in .ico line,.in .ico polyline{stroke-dashoffset:0}
+
+  /* ---------- Direction cards ---------- */
+  .dir{position:relative;overflow:hidden;border-radius:22px;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;
+    background:#0E1512;color:#F6F3EC;isolation:isolate}
+  .dir img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34;filter:grayscale(1) contrast(1.05);
+    transform:scale(1.06);transition:transform 1.1s var(--ease),opacity .8s ease,filter .8s ease;z-index:-2}
+  .dir:hover img{transform:scale(1.14);opacity:.55;filter:grayscale(0) contrast(1)}
+  .dir::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,21,18,.25) 0%,rgba(14,21,18,.86) 62%,rgba(14,21,18,.96) 100%)}
+  .dir .arrow{transition:transform .5s var(--ease)}
+  .dir:hover .arrow{transform:translateX(8px)}
+  .dir .fillbar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--copper);transition:width .8s var(--ease)}
+  .dir:hover .fillbar{width:100%}
+
+  /* ---------- Timeline ---------- */
+  .step-dot{box-shadow:0 0 0 0 rgba(192,96,43,.45);transition:background .5s ease,box-shadow .6s ease,transform .5s var(--ease)}
+  .step.active .step-dot{background:var(--copper);transform:scale(1.18);box-shadow:0 0 0 10px rgba(192,96,43,.14)}
+  .step.active .step-num{color:var(--copper)}
+
+  /* ---------- Tags ---------- */
+  .tag{border:1px solid rgba(14,21,18,.14);border-radius:999px;padding:.6rem 1.05rem;font-size:.9rem;
+    transition:background .35s ease,color .35s ease,transform .45s var(--ease),border-color .35s ease;background:#fff}
+  .tag:hover{background:var(--ink);color:#F6F3EC;transform:translateY(-3px);border-color:var(--ink)}
+
+  /* ---------- Before/After slider ---------- */
+  .ba{position:relative;border-radius:22px;overflow:hidden;background:#0E1512;user-select:none;touch-action:pan-y;
+    box-shadow:0 40px 90px -50px rgba(14,21,18,.6)}
+  .ba-pane{position:absolute;inset:0;padding:18px}
+  .ba-after{clip-path:inset(0 0 0 var(--split,50%))}
+  .ba-handle{position:absolute;top:0;bottom:0;left:var(--split,50%);width:2px;background:linear-gradient(180deg,transparent,rgba(255,255,255,.85),rgba(255,255,255,.85),transparent);transform:translateX(-1px);z-index:20;cursor:ew-resize}
+  .ba-grip{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;
+    background:#F6F3EC;color:#0E1512;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.6);transition:transform .3s var(--ease)}
+  .ba:hover .ba-grip{transform:translate(-50%,-50%) scale(1.07)}
+
+  .mock{height:100%;border-radius:14px;border:1px solid rgba(255,255,255,.09);background:#131B17;overflow:hidden;display:flex;flex-direction:column}
+  .mock-bar{display:flex;align-items:center;gap:7px;padding:10px 13px;border-bottom:1px solid rgba(255,255,255,.08);background:#182220}
+  .dot{width:9px;height:9px;border-radius:50%}
+  .trow{display:grid;grid-template-columns:1.4fr 1fr 1fr .8fr;gap:8px;padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.05)}
+  .tbar{height:7px;border-radius:4px;background:rgba(255,255,255,.14)}
+  .tbar.warn{background:rgba(192,96,43,.75)}
+  .tbar.miss{background:rgba(255,255,255,.06);border:1px dashed rgba(255,120,90,.5)}
+  .kpitile{border:1px solid rgba(255,255,255,.09);border-radius:11px;padding:11px;background:rgba(255,255,255,.03)}
+  .chartbar{width:100%;border-radius:4px 4px 0 0;background:linear-gradient(180deg,#DD8148,#8a4520);height:0;transition:height 1.1s var(--ease)}
+  .in-view .chartbar{height:var(--h)}
+
+  /* ---------- Magnetic ---------- */
+  .mag{transition:transform .35s var(--ease)}
+
+  /* ---------- Progress ---------- */
+  #prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--copper),#DD8148);width:0;z-index:100}
+
+  .link-u{position:relative}
+  .link-u::after{content:"";position:absolute;left:0;bottom:-3px;height:1px;width:0;background:currentColor;transition:width .4s var(--ease)}
+  .link-u:hover::after{width:100%}
+
+  .num-big{font-variant-numeric:tabular-nums}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+    .js .reveal,.js .reveal-x{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body class="antialiased">
+
+<div id="prog"></div>
+
+<!-- ================= NAV ================= -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-500">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex items-center justify-between h-[72px]">
+      <a href="#hero" class="flex items-center gap-3 group">
+        <span class="w-10 h-10 rounded-xl bg-copper text-white font-display font-extrabold grid place-items-center text-sm tracking-tight group-hover:rotate-6 transition-transform duration-500">РУ</span>
+        <span class="leading-tight">
+          <span id="navName" class="block font-display font-bold text-[15px] text-paper transition-colors">Регина Уразова</span>
+          <span id="navSub" class="block text-[11px] tracking-[.14em] uppercase text-paper/50 transition-colors">Оптимизация бизнеса</span>
+        </span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7 text-[14px] font-medium">
+        <a href="#benefits" class="navlink text-paper/75 hover:text-paper link-u transition-colors">Результат</a>
+        <a href="#beforeafter" class="navlink text-paper/75 hover:text-paper link-u transition-colors">До и После</a>
+        <a href="#directions" class="navlink text-paper/75 hover:text-paper link-u transition-colors">Направления</a>
+        <a href="#approach" class="navlink text-paper/75 hover:text-paper link-u transition-colors">Подход</a>
+        <a href="#expertise" class="navlink text-paper/75 hover:text-paper link-u transition-colors">Экспертиза</a>
+        <a href="#about" class="navlink text-paper/75 hover:text-paper link-u transition-colors">Обо мне</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#contacts" class="mag hidden sm:inline-flex items-center gap-2 bg-copper hover:bg-copperL text-white text-[14px] font-semibold px-5 py-2.5 rounded-full transition-colors">
+          Связаться
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button id="burger" aria-label="Меню" class="lg:hidden w-10 h-10 rounded-lg border border-white/20 grid place-items-center">
+          <span class="block w-5 h-[2px] bg-paper relative before:content-[''] before:absolute before:w-5 before:h-[2px] before:bg-paper before:-top-1.5 after:content-[''] after:absolute after:w-5 after:h-[2px] after:bg-paper after:top-1.5"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="mobileMenu" class="lg:hidden overflow-hidden max-h-0 transition-all duration-500 bg-ink/97 backdrop-blur-xl border-t border-white/10">
+    <div class="px-6 py-5 flex flex-col gap-1 text-paper">
+      <a href="#benefits" class="mob py-2.5 border-b border-white/10">Что получит ваш бизнес</a>
+      <a href="#beforeafter" class="mob py-2.5 border-b border-white/10">До и После</a>
+      <a href="#directions" class="mob py-2.5 border-b border-white/10">Направления работы</a>
+      <a href="#approach" class="mob py-2.5 border-b border-white/10">Подход к работе</a>
+      <a href="#expertise" class="mob py-2.5 border-b border-white/10">Экспертиза</a>
+      <a href="#audience" class="mob py-2.5 border-b border-white/10">Кому полезна</a>
+      <a href="#about" class="mob py-2.5 border-b border-white/10">Обо мне</a>
+      <a href="#contacts" class="mob mt-4 bg-copper text-center py-3 rounded-full font-semibold">Связаться</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="hero" class="hero relative bg-ink text-paper overflow-hidden pt-[104px] pb-16 lg:pt-[132px] lg:pb-24">
+  <div class="absolute inset-0 gridbg opacity-70"></div>
+  <div class="spot"></div>
+  <svg class="absolute -right-24 -top-24 w-[520px] h-[520px] opacity-[.18] spin hidden md:block" viewBox="0 0 200 200" fill="none" stroke="#DD8148" stroke-width=".5">
+    <circle cx="100" cy="100" r="90"/><circle cx="100" cy="100" r="70" stroke-dasharray="3 6"/><circle cx="100" cy="100" r="50"/><circle cx="100" cy="100" r="30" stroke-dasharray="2 5"/>
+  </svg>
+  <div class="absolute left-0 bottom-0 h-px w-full bg-gradient-to-r from-transparent via-copper/40 to-transparent"></div>
+
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+      <div class="lg:col-span-7">
+        <div class="inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-[12px] tracking-[.13em] uppercase text-paper/70 mb-7 reveal" style="--d:80ms">
+          <span class="w-1.5 h-1.5 rounded-full bg-copperL"></span>
+          Эксперт по оптимизации бизнес-процессов
+        </div>
+
+        <h1 class="font-display font-extrabold leading-[1.03] tracking-[-.025em] text-[34px] sm:text-[46px] lg:text-[58px] mb-7">
+          <span class="block" id="kinetic1"></span>
+          <span class="block text-copperL sweep" id="kinetic2"></span>
+        </h1>
+
+        <p class="text-[16.5px] sm:text-[18px] leading-relaxed text-paper/72 max-w-2xl mb-9 reveal" style="--d:900ms">
+          Помогаю компаниям <strong class="text-paper font-semibold">устранять потери</strong>, повышать управляемость и находить точки роста прибыли через системный анализ, автоматизацию и управленческую аналитику.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 mb-12 reveal" style="--d:1020ms">
+          <a href="#contacts" class="mag group inline-flex items-center gap-2.5 bg-copper hover:bg-copperL text-white font-semibold px-7 py-4 rounded-full transition-colors">
+            Обсудить задачу
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="group-hover:translate-x-1 transition-transform"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#beforeafter" class="mag inline-flex items-center gap-2.5 border border-white/25 hover:border-white/60 text-paper font-medium px-7 py-4 rounded-full transition-colors">
+            Смотреть «До и После»
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-5 sm:gap-8 max-w-xl border-t border-white/10 pt-7 reveal" style="--d:1140ms">
+          <div>
+            <div class="font-display font-extrabold text-3xl sm:text-4xl num-big" data-count="5" data-suffix="">0</div>
+            <div class="text-[12.5px] text-paper/55 mt-1 leading-snug">этапов от диагностики<br>до контроля результата</div>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-3xl sm:text-4xl num-big" data-count="4">0</div>
+            <div class="text-[12.5px] text-paper/55 mt-1 leading-snug">направления<br>работы</div>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-3xl sm:text-4xl num-big" data-count="14" data-suffix="+">0</div>
+            <div class="text-[12.5px] text-paper/55 mt-1 leading-snug">инструментов<br>анализа и автоматизации</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 relative">
+        <div class="relative max-w-[420px] mx-auto lg:mx-0 lg:ml-auto">
+          <div class="absolute -inset-4 rounded-[30px] border border-white/10"></div>
+          <div class="mask-rev reveal-img relative rounded-[24px] overflow-hidden aspect-[4/5] bg-ink3">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80" alt="Регина Уразова — эксперт по оптимизации бизнес-процессов" class="w-full h-full object-cover object-top">
+            <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/10 to-transparent"></div>
+          </div>
+
+          <div class="float absolute -left-4 sm:-left-10 top-[18%] bg-paper text-ink rounded-2xl px-4 py-3 shadow-2xl w-[190px]">
+            <div class="text-[11px] uppercase tracking-[.12em] text-ink/45 mb-1">Управляемость</div>
+            <div class="font-display font-bold text-[14px] leading-tight">Единая картина бизнеса</div>
+            <div class="mt-2.5 flex items-end gap-1 h-7">
+              <span class="w-2 bg-ink/15 rounded-sm" style="height:35%"></span>
+              <span class="w-2 bg-ink/25 rounded-sm" style="height:55%"></span>
+              <span class="w-2 bg-moss rounded-sm" style="height:75%"></span>
+              <span class="w-2 bg-copper rounded-sm" style="height:100%"></span>
+            </div>
+          </div>
+
+          <div class="float d1 absolute -right-3 sm:-right-8 bottom-[14%] bg-ink2 border border-white/12 rounded-2xl px-4 py-3 shadow-2xl w-[196px]">
+            <div class="flex items-center gap-2 mb-1.5">
+              <span class="w-2 h-2 rounded-full bg-mossL animate-pulse"></span>
+              <span class="text-[11px] uppercase tracking-[.12em] text-paper/50">Контроль данных</span>
+            </div>
+            <div class="font-display font-bold text-[14px] text-paper leading-tight">Показатели без дублей<br>и ручного ввода</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="bg-ink2 border-y border-white/8 py-4 overflow-hidden">
+  <div class="marquee gap-10 text-paper/40 text-[13px] tracking-[.16em] uppercase whitespace-nowrap font-medium">
+    <span class="flex gap-10">
+      <span>Бизнес-анализ</span><span class="text-copperL">•</span><span>AS-IS / TO-BE</span><span class="text-copperL">•</span><span>CRM Битрикс24</span><span class="text-copperL">•</span><span>1С ERP</span><span class="text-copperL">•</span><span>Power BI</span><span class="text-copperL">•</span><span>Power Query</span><span class="text-copperL">•</span><span>BPMN 2.0</span><span class="text-copperL">•</span><span>KPI</span><span class="text-copperL">•</span><span>Управленческая отчётность</span><span class="text-copperL">•</span><span>Продажи</span><span class="text-copperL">•</span><span>Закупки</span><span class="text-copperL">•</span><span>Логистика</span><span class="text-copperL">•</span>
+    </span>
+    <span class="flex gap-10" aria-hidden="true">
+      <span>Бизнес-анализ</span><span class="text-copperL">•</span><span>AS-IS / TO-BE</span><span class="text-copperL">•</span><span>CRM Битрикс24</span><span class="text-copperL">•</span><span>1С ERP</span><span class="text-copperL">•</span><span>Power BI</span><span class="text-copperL">•</span><span>Power Query</span><span class="text-copperL">•</span><span>BPMN 2.0</span><span class="text-copperL">•</span><span>KPI</span><span class="text-copperL">•</span><span>Управленческая отчётность</span><span class="text-copperL">•</span><span>Продажи</span><span class="text-copperL">•</span><span>Закупки</span><span class="text-copperL">•</span><span>Логистика</span><span class="text-copperL">•</span>
+    </span>
+  </div>
+</div>
+
+<!-- ================= BENEFITS ================= -->
+<section id="benefits" class="relative py-20 lg:py-28">
+  <div class="absolute inset-0 gridbg-light opacity-60"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-3xl mb-14">
+      <div class="flex items-center gap-3 mb-5 reveal">
+        <span class="w-8 h-px bg-copper"></span>
+        <span class="text-[12px] tracking-[.18em] uppercase text-copper font-semibold">01 — Результат</span>
+      </div>
+      <h2 class="font-display font-extrabold text-[32px] sm:text-[42px] lg:text-[50px] leading-[1.06] tracking-[-.02em] reveal" style="--d:80ms">
+        Что получит ваш бизнес
+      </h2>
+      <p class="mt-5 text-[16.5px] leading-relaxed text-ink/62 reveal" style="--d:160ms">
+        Изменения, которые отражаются на финансовом результате: управляемость растёт, потери сокращаются, а решения перестают зависеть от догадок.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- card 1 -->
+      <article class="card p-7 reveal" style="--d:0ms">
+        <div class="w-12 h-12 rounded-xl bg-ink grid place-items-center mb-6">
+          <svg class="ico" style="--len:200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DD8148" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6 20V10"/><path d="M11 20V4"/><path d="M16 20v-7"/><path d="M21 20v-4"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-[19px] mb-3">Повышение управляемости</h3>
+        <p class="text-[14.5px] leading-relaxed text-ink/60">Вы видите происходящее в компании в реальном времени и управляете процессами, а не реагируете на последствия.</p>
+      </article>
+      <!-- card 2 -->
+      <article class="card p-7 reveal" style="--d:80ms">
+        <div class="w-12 h-12 rounded-xl bg-ink grid place-items-center mb-6">
+          <svg class="ico" style="--len:200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DD8148" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l9-3 9 3v6c0 5-4 8-9 9-5-1-9-4-9-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-[19px] mb-3">Снижение операционных потерь</h3>
+        <p class="text-[14.5px] leading-relaxed text-ink/60">Устраняются дублирование действий, простои, лишние согласования и потери, которые не видны без системного анализа.</p>
+      </article>
+      <!-- card 3 -->
+      <article class="card p-7 reveal" style="--d:160ms">
+        <div class="w-12 h-12 rounded-xl bg-ink grid place-items-center mb-6">
+          <svg class="ico" style="--len:200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DD8148" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18l-7 8v7l-4 2v-9L3 4z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-[19px] mb-3">Контроль продаж</h3>
+        <p class="text-[14.5px] leading-relaxed text-ink/60">Каждая заявка на контроле: от первого контакта до сделки. Воронка прозрачна, упущенные возможности не теряются.</p>
+      </article>
+      <!-- card 4 -->
+      <article class="card p-7 reveal" style="--d:0ms">
+        <div class="w-12 h-12 rounded-xl bg-ink grid place-items-center mb-6">
+          <svg class="ico" style="--len:200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DD8148" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/><path d="M3 20h18"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-[19px] mb-3">Рост эффективности бизнеса</h3>
+        <p class="text-[14.5px] leading-relaxed text-ink/60">Одинаковый объём работы выполняется быстрее и дешевле — ресурс высвобождается для роста выручки и прибыли.</p>
+      </article>
+      <!-- card 5 -->
+      <article class="card p-7 reveal" style="--d:80ms">
+        <div class="w-12 h-12 rounded-xl bg-ink grid place-items-center mb-6">
+          <svg class="ico" style="--len:220" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DD8148" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9h-9V3z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-[19px] mb-3">Управление на основе данных</h3>
+        <p class="text-[14.5px] leading-relaxed text-ink/60">Вместо мнений — измеримые показатели. Отчётность собирается автоматически и отвечает на вопросы руководителя.</p>
+      </article>
+      <!-- card 6 -->
+      <article class="card p-7 reveal" style="--d:160ms">
+        <div class="w-12 h-12 rounded-xl bg-ink grid place-items-center mb-6">
+          <svg class="ico" style="--len:200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DD8148" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-[19px] mb-3">Масштабируемые процессы</h3>
+        <p class="text-[14.5px] leading-relaxed text-ink/60">Процессы описаны и отлажены так, что рост объёма не ломает систему и не требует ручного «тушения пожаров».</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BEFORE / AFTER ================= -->
+<section id="beforeafter" class="relative py-20 lg:py-28 bg-ink text-paper overflow-hidden">
+  <div class="absolute inset-0 gridbg opacity-60"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
+      <div class="max-w-2xl">
+        <div class="flex items-center gap-3 mb-5 reveal">
+          <span class="w-8 h-px bg-copper"></span>
+          <span class="text-[12px] tracking-[.18em] uppercase text-copperL font-semibold">02 — Сравнение</span>
+        </div>
+        <h2 class="font-display font-extrabold text-[32px] sm:text-[42px] lg:text-[50px] leading-[1.06] tracking-[-.02em] reveal" style="--d:80ms">До и После</h2>
+        <p class="mt-5 text-[16.5px] leading-relaxed text-paper/60 reveal" style="--d:160ms">
+          Как выглядит управление компанией, когда решения принимаются интуитивно — и когда за ними стоит прозрачная система показателей.
+        </p>
+      </div>
+      <div class="text-[13px] text-paper/45 flex items-center gap-2 reveal" style="--d:220ms">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 7l-4 5 4 5M16 7l4 5-4 5"/></svg>
+        Потяните ползунок
+      </div>
+    </div>
+
+    <!-- Slider -->
+    <div id="ba" class="ba h-[400px] sm:h-[460px] reveal" style="--d:120ms;--split:50%">
+      <!-- BEFORE -->
+      <div class="ba-pane">
+        <div class="mock">
+          <div class="mock-bar">
+            <span class="dot" style="background:#7d4a3f"></span><span class="dot" style="background:#6b6042"></span><span class="dot" style="background:#3f5a4c"></span>
+            <span class="ml-2 text-[11.5px] text-paper/45 font-medium">Отчёт_продаж_v7_FINAL(2).xlsx</span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col gap-2 overflow-hidden">
+            <div class="flex gap-2 mb-1">
+              <span class="text-[10.5px] px-2 py-1 rounded-md bg-copper/20 text-copperL border border-copper/25">Расхождения: 14</span>
+              <span class="text-[10.5px] px-2 py-1 rounded-md bg-white/5 text-paper/45 border border-white/10">Обновлено: 3 дня назад</span>
+            </div>
+            <div class="trow"><span class="tbar" style="width:80%"></span><span class="tbar warn" style="width:60%"></span><span class="tbar miss"></span><span class="tbar" style="width:40%"></span></div>
+            <div class="trow"><span class="tbar" style="width:64%"></span><span class="tbar miss"></span><span class="tbar" style="width:52%"></span><span class="tbar warn" style="width:70%"></span></div>
+            <div class="trow"><span class="tbar miss"></span><span class="tbar" style="width:75%"></span><span class="tbar" style="width:44%"></span><span class="tbar" style="width:35%"></span></div>
+            <div class="trow"><span class="tbar" style="width:88%"></span><span class="tbar" style="width:58%"></span><span class="tbar warn" style="width:48%"></span><span class="tbar miss"></span></div>
+            <div class="trow"><span class="tbar" style="width:55%"></span><span class="tbar miss"></span><span class="tbar" style="width:66%"></span><span class="tbar" style="width:42%"></span></div>
+            <div class="trow"><span class="tbar" style="width:72%"></span><span class="tbar" style="width:50%"></span><span class="tbar" style="width:38%"></span><span class="tbar warn" style="width:62%"></span></div>
+            <div class="trow"><span class="tbar warn" style="width:58%"></span><span class="tbar" style="width:70%"></span><span class="tbar miss"></span><span class="tbar" style="width:46%"></span></div>
+            <div class="mt-auto flex items-center gap-2 text-[11px] text-paper/40 pt-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-copper"></span>
+              Данные вручную, ответственный не определён
+            </div>
+          </div>
+        </div>
+        <div class="absolute top-4 left-4 z-10 text-[11px] font-semibold tracking-[.16em] uppercase bg-white/10 backdrop-blur px-3 py-1.5 rounded-full border border-white/15">До</div>
+      </div>
+
+      <!-- AFTER -->
+      <div class="ba-pane ba-after">
+        <div class="mock in-view">
+          <div class="mock-bar">
+            <span class="dot" style="background:#3F7A62"></span><span class="dot" style="background:#DD8148"></span><span class="dot" style="background:#5a6b63"></span>
+            <span class="ml-2 text-[11.5px] text-paper/55 font-medium">Панель управления · Данные актуальны</span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col gap-3">
+            <div class="grid grid-cols-3 gap-2.5">
+              <div class="kpitile">
+                <div class="text-[10.5px] uppercase tracking-[.1em] text-paper/45 mb-1">Выручка</div>
+                <div class="font-display font-extrabold text-paper text-[17px] num-big">100%</div>
+                <div class="text-[10.5px] text-mossL mt-0.5">план выполнен</div>
+              </div>
+              <div class="kpitile">
+                <div class="text-[10.5px] uppercase tracking-[.1em] text-paper/45 mb-1">Конверсия</div>
+                <div class="font-display font-extrabold text-paper text-[17px] num-big">28%</div>
+                <div class="text-[10.5px] text-mossL mt-0.5">все этапы под контролем</div>
+              </div>
+              <div class="kpitile">
+                <div class="text-[10.5px] uppercase tracking-[.1em] text-paper/45 mb-1">Потери</div>
+                <div class="font-display font-extrabold text-paper text-[17px] num-big">−0</div>
+                <div class="text-[10.5px] text-mossL mt-0.5">дубли исключены</div>
+              </div>
+            </div>
+            <div class="kpitile flex-1 flex flex-col">
+              <div class="text-[11px] text-paper/50 mb-2.5">Динамика по неделям</div>
+              <div class="flex items-end gap-2 flex-1 min-h-0">
+                <div class="flex-1 h-full flex items-end"><div class="chartbar" style="--h:38%"></div></div>
+                <div class="flex-1 h-full flex items-end"><div class="chartbar" style="--h:52%"></div></div>
+                <div class="flex-1 h-full flex items-end"><div class="chartbar" style="--h:45%"></div></div>
+                <div class="flex-1 h-full flex items-end"><div class="chartbar" style="--h:68%"></div></div>
+                <div class="flex-1 h-full flex items-end"><div class="chartbar" style="--h:74%"></div></div>
+                <div class="flex-1 h-full flex items-end"><div class="chartbar" style="--h:88%"></div></div>
+                <div class="flex-1 h-full flex items-end"><div class="chartbar" style="--h:100%"></div></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 text-[11px] text-paper/45">
+              <span class="w-1.5 h-1.5 rounded-full bg-mossL"></span>
+              Автоматизированная выгрузка · зона ответственности назначена
+            </div>
+          </div>
+        </div>
+        <div class="absolute top-4 right-4 z-10 text-[11px] font-semibold tracking-[.16em] uppercase bg-copper text-white px-3 py-1.5 rounded-full">После</div>
+      </div>
+
+      <div class="ba-handle" id="baHandle" role="slider" tabindex="0" aria-label="Сравнение до и после" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <div class="ba-grip">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Comparison list -->
+    <div class="mt-12 divide-y divide-white/10 border-y border-white/10">
+      <div class="grid md:grid-cols-2 gap-6 md:gap-12 py-6 reveal">
+        <div class="flex gap-4">
+          <span class="mt-1 w-6 h-6 rounded-full border border-copper/50 text-copperL text-[11px] grid place-items-center shrink-0">✕</span>
+          <div>
+            <div class="text-[11px] uppercase tracking-[.14em] text-paper/35 mb-1.5">Было</div>
+            <p class="text-[15.5px] text-paper/75 leading-relaxed">Решения принимаются интуитивно, на основе отдельных мнений</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <span class="mt-1 w-6 h-6 rounded-full bg-moss text-white text-[11px] grid place-items-center shrink-0">✓</span>
+          <div>
+            <div class="text-[11px] uppercase tracking-[.14em] text-mossL mb-1.5">Стало</div>
+            <p class="text-[15.5px] text-paper leading-relaxed">Единая картина бизнеса и прозрачная система показателей</p>
+          </div>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 md:gap-12 py-6 reveal" style="--d:60ms">
+        <div class="flex gap-4">
+          <span class="mt-1 w-6 h-6 rounded-full border border-copper/50 text-copperL text-[11px] grid place-items-center shrink-0">✕</span>
+          <div>
+            <div class="text-[11px] uppercase tracking-[.14em] text-paper/35 mb-1.5">Было</div>
+            <p class="text-[15.5px] text-paper/75 leading-relaxed">О проблемах известно постфактум — когда упущена выручка или сорван срок</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <span class="mt-1 w-6 h-6 rounded-full bg-moss text-white text-[11px] grid place-items-center shrink-0">✓</span>
+          <div>
+            <div class="text-[11px] uppercase tracking-[.14em] text-mossL mb-1.5">Стало</div>
+            <p class="text-[15.5px] text-paper leading-relaxed">Контроль всех этапов работы: от заявки до отгрузки и оплаты</p>
+          </div>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 md:gap-12 py-6 reveal" style="--d:120ms">
+        <div class="flex gap-4">
+          <span class="mt-1 w-6 h-6 rounded-full border border-copper/50 text-copperL text-[11px] grid place-items-center shrink-0">✕</span>
+          <div>
+            <div class="text-[11px] uppercase tracking-[.14em] text-paper/35 mb-1.5">Было</div>
+            <p class="text-[15.5px] text-paper/75 leading-relaxed">Функции размыты, за результат отвечает «как получится»</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <span class="mt-1 w-6 h-6 rounded-full bg-moss text-white text-[11px] grid place-items-center shrink-0">✓</span>
+          <div>
+            <div class="text-[11px] uppercase tracking-[.14em] text-mossL mb-1.5">Стало</div>
+            <p class="text-[15.5px] text-paper leading-relaxed">Чёткое распределение функций и зон ответственности</p>
+          </div>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 md:gap-12 py-6 reveal" style="--d:180ms">
+        <div class="flex gap-4">
+          <span class="mt-1 w-6 h-6 rounded-full border border-copper/50 text-copperL text-[11px] grid place-items-center shrink-0">✕</span>
+          <div>
+            <div class="text-[11px] uppercase tracking-[.14em] text-paper/35 mb-1.5">Было</div>
+            <p class="text-[15.5px] text-paper/75 leading-relaxed">Данные вносятся вручную: ошибки, дубли и расхождения между системами</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <span class="mt-1 w-6 h-6 rounded-full bg-moss text-white text-[11px] grid place-items-center shrink-0">✓</span>
+          <div>
+            <div class="text-[11px] uppercase tracking-[.14em] text-mossL mb-1.5">Стало</div>
+            <p class="text-[15.5px] text-paper leading-relaxed">Автоматизированный контроль данных и достоверность отчётности</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIRECTIONS ================= -->
+<section id="directions" class="relative py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-3xl mb-14">
+      <div class="flex items-center gap-3 mb-5 reveal">
+        <span class="w-8 h-px bg-copper"></span>
+        <span class="text-[12px] tracking-[.18em] uppercase text-copper font-semibold">03 — Направления</span>
+      </div>
+      <h2 class="font-display font-extrabold text-[32px] sm:text-[42px] lg:text-[50px] leading-[1.06] tracking-[-.02em] reveal" style="--d:80ms">Направления работы</h2>
+      <p class="mt-5 text-[16.5px] leading-relaxed text-ink/62 reveal" style="--d:160ms">Четыре взаимосвязанных направления, из которых складывается управляемая система компании.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-5">
+      <article class="dir reveal">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=80" alt="Оптимизация бизнес-процессов">
+        <div class="p-7 sm:p-8 relative">
+          <div class="text-[12px] tracking-[.16em] text-copperL font-semibold mb-3">01</div>
+          <h3 class="font-display font-bold text-[23px] sm:text-[26px] mb-3">Оптимизация бизнес-процессов</h3>
+          <p class="text-[14.5px] text-paper/65 leading-relaxed max-w-md">Описываю текущие процессы, нахожу узкие места и потери, проектирую целевую модель, которая работает без ручного напряжения.</p>
+          <div class="mt-5 flex items-center gap-2 text-[13.5px] font-semibold text-paper">Узнать больше <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        </div>
+        <span class="fillbar"></span>
+      </article>
+
+      <article class="dir reveal" style="--d:80ms">
+        <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1000&q=80" alt="CRM и автоматизация">
+        <div class="p-7 sm:p-8 relative">
+          <div class="text-[12px] tracking-[.16em] text-copperL font-semibold mb-3">02</div>
+          <h3 class="font-display font-bold text-[23px] sm:text-[26px] mb-3">CRM и автоматизация</h3>
+          <p class="text-[14.5px] text-paper/65 leading-relaxed max-w-md">Настраиваю Битрикс24 и связку с 1С: воронки, задачи, скрипты, автоназначение ответственных и синхронизацию данных без ручного ввода.</p>
+          <div class="mt-5 flex items-center gap-2 text-[13.5px] font-semibold text-paper">Узнать больше <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        </div>
+        <span class="fillbar"></span>
+      </article>
+
+      <article class="dir reveal" style="--d:0ms">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80" alt="Управленческая аналитика">
+        <div class="p-7 sm:p-8 relative">
+          <div class="text-[12px] tracking-[.16em] text-copperL font-semibold mb-3">03</div>
+          <h3 class="font-display font-bold text-[23px] sm:text-[26px] mb-3">Управленческая аналитика</h3>
+          <p class="text-[14.5px] text-paper/65 leading-relaxed max-w-md">Строю систему показателей и дашборды: продажи, маржинальность, закупки, логистика. Данные из разных источников собираются в одну картину.</p>
+          <div class="mt-5 flex items-center gap-2 text-[13.5px] font-semibold text-paper">Узнать больше <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        </div>
+        <span class="fillbar"></span>
+      </article>
+
+      <article class="dir reveal" style="--d:80ms">
+        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=80" alt="Регламентация деятельности">
+        <div class="p-7 sm:p-8 relative">
+          <div class="text-[12px] tracking-[.16em] text-copperL font-semibold mb-3">04</div>
+          <h3 class="font-display font-bold text-[23px] sm:text-[26px] mb-3">Регламентация деятельности</h3>
+          <p class="text-[14.5px] text-paper/65 leading-relaxed max-w-md">Регламенты, положения, должностные инструкции и карты процессов на BPMN 2.0 — рабочие документы, а не пылящиеся файлы.</p>
+          <div class="mt-5 flex items-center gap-2 text-[13.5px] font-semibold text-paper">Узнать больше <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+        </div>
+        <span class="fillbar"></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPROACH ================= -->
+<section id="approach" class="relative py-20 lg:py-28 bg-white">
+  <div class="absolute inset-0 gridbg-light opacity-70"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-4">
+        <div class="lg:sticky lg:top-28">
+          <div class="flex items-center gap-3 mb-5 reveal">
+            <span class="w-8 h-px bg-copper"></span>
+            <span class="text-[12px] tracking-[.18em] uppercase text-copper font-semibold">04 — Подход</span>
+          </div>
+          <h2 class="font-display font-extrabold text-[32px] sm:text-[42px] leading-[1.06] tracking-[-.02em] reveal" style="--d:80ms">Подход<br>к работе</h2>
+          <p class="mt-5 text-[16px] leading-relaxed text-ink/62 max-w-sm reveal" style="--d:160ms">
+            Системная работа по этапам: каждый шаг опирается на предыдущий, а результат подтверждается цифрами, а не впечатлениями.
+          </p>
+          <a href="#contacts" class="mag mt-8 inline-flex items-center gap-2.5 bg-ink hover:bg-ink3 text-paper font-semibold px-6 py-3.5 rounded-full transition-colors reveal" style="--d:220ms">
+            Начать с диагностики
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-8 relative">
+        <!-- animated line -->
+        <svg class="absolute left-[19px] top-3 bottom-3 w-[2px] hidden sm:block" width="2" height="100%" preserveAspectRatio="none" viewBox="0 0 2 100" id="lineSvg">
+          <line x1="1" y1="0" x2="1" y2="100" stroke="#E3DCCD" stroke-width="2"/>
+          <line id="lineProgress" x1="1" y1="0" x2="1" y2="100" stroke="#C0602B" stroke-width="2" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+        </svg>
+
+        <div class="space-y-4" id="steps">
+          <div class="step relative sm:pl-[72px] pl-[54px] py-5 rounded-2xl transition-colors duration-500 reveal">
+            <div class="step-dot absolute left-[12px] sm:left-[12px] top-[26px] w-4 h-4 rounded-full bg-sand border-2 border-white"></div>
+            <div class="step-num font-display font-extrabold text-[13px] tracking-[.14em] text-ink/30 mb-2">ЭТАП 01</div>
+            <h3 class="font-display font-bold text-[22px] sm:text-[25px] mb-2.5">Диагностика</h3>
+            <p class="text-[15px] leading-relaxed text-ink/62 max-w-2xl">Собираю фактуру: как устроены процессы, где и как теряются деньги и время, какие данные уже есть в учётных системах. Фиксирую исходную точку и критерии результата.</p>
+          </div>
+          <div class="step relative sm:pl-[72px] pl-[54px] py-5 rounded-2xl transition-colors duration-500 reveal" style="--d:60ms">
+            <div class="step-dot absolute left-[12px] top-[26px] w-4 h-4 rounded-full bg-sand border-2 border-white"></div>
+            <div class="step-num font-display font-extrabold text-[13px] tracking-[.14em] text-ink/30 mb-2">ЭТАП 02</div>
+            <h3 class="font-display font-bold text-[22px] sm:text-[25px] mb-2.5">Анализ</h3>
+            <p class="text-[15px] leading-relaxed text-ink/62 max-w-2xl">Строю карту процессов AS-IS, выявляю узкие места, дублирование функций, разрывы в данных и неэффективные участки. Приоритизирую задачи по влиянию на прибыль.</p>
+          </div>
+          <div class="step relative sm:pl-[72px] pl-[54px] py-5 rounded-2xl transition-colors duration-500 reveal" style="--d:120ms">
+            <div class="step-dot absolute left-[12px] top-[26px] w-4 h-4 rounded-full bg-sand border-2 border-white"></div>
+            <div class="step-num font-display font-extrabold text-[13px] tracking-[.14em] text-ink/30 mb-2">ЭТАП 03</div>
+            <h3 class="font-display font-bold text-[22px] sm:text-[25px] mb-2.5">Проектирование</h3>
+            <p class="text-[15px] leading-relaxed text-ink/62 max-w-2xl">Разрабатываю целевую модель TO-BE: процессы, регламенты, распределение функций, структуру показателей и KPI, сценарий автоматизации в CRM и учётных системах.</p>
+          </div>
+          <div class="step relative sm:pl-[72px] pl-[54px] py-5 rounded-2xl transition-colors duration-500 reveal" style="--d:180ms">
+            <div class="step-dot absolute left-[12px] top-[26px] w-4 h-4 rounded-full bg-sand border-2 border-white"></div>
+            <div class="step-num font-display font-extrabold text-[13px] tracking-[.14em] text-ink/30 mb-2">ЭТАП 04</div>
+            <h3 class="font-display font-bold text-[22px] sm:text-[25px] mb-2.5">Внедрение</h3>
+            <p class="text-[15px] leading-relaxed text-ink/62 max-w-2xl">Настраиваю инструменты, переношу данные, подключаю отчётность, обучаю команду работе в новой системе. Внедрение идёт параллельно с операционной работой.</p>
+          </div>
+          <div class="step relative sm:pl-[72px] pl-[54px] py-5 rounded-2xl transition-colors duration-500 reveal" style="--d:240ms">
+            <div class="step-dot absolute left-[12px] top-[26px] w-4 h-4 rounded-full bg-sand border-2 border-white"></div>
+            <div class="step-num font-display font-extrabold text-[13px] tracking-[.14em] text-ink/30 mb-2">ЭТАП 05</div>
+            <h3 class="font-display font-bold text-[22px] sm:text-[25px] mb-2.5">Контроль результата</h3>
+            <p class="text-[15px] leading-relaxed text-ink/62 max-w-2xl">Отслеживаю показатели в динамике, сверяю их с ожиданиями и корректирую решения по данным. Система закрепляется в работе компании.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERTISE ================= -->
+<section id="expertise" class="relative py-20 lg:py-28 bg-ink2 text-paper overflow-hidden">
+  <div class="absolute inset-0 gridbg opacity-50"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-3xl mb-12">
+      <div class="flex items-center gap-3 mb-5 reveal">
+        <span class="w-8 h-px bg-copper"></span>
+        <span class="text-[12px] tracking-[.18em] uppercase text-copperL font-semibold">05 — Инструменты</span>
+      </div>
+      <h2 class="font-display font-extrabold text-[32px] sm:text-[42px] lg:text-[50px] leading-[1.06] tracking-[-.02em] reveal" style="--d:80ms">Экспертиза</h2>
+      <p class="mt-5 text-[16.5px] leading-relaxed text-paper/60 reveal" style="--d:160ms">Методологии, системы и инструменты, с которыми я работаю каждый день.</p>
+    </div>
+
+    <div class="flex flex-wrap gap-2.5 sm:gap-3" id="tagBox">
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal">Бизнес-анализ</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:40ms">Бизнес-процессы (AS-IS / TO-BE)</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:80ms">CRM Битрикс24</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:120ms">1С ERP</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:160ms">Управленческая отчётность</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:200ms">KPI</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:240ms">Продажи</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:280ms">Закупки</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:320ms">Логистика</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:360ms">Excel</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:400ms">Power Query</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:440ms">Power BI</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:480ms">BPMN 2.0</span>
+      <span class="tag !bg-white/5 !text-paper !border-white/15 hover:!bg-copper hover:!border-copper reveal" style="--d:520ms">Проектное управление</span>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-5 mt-14">
+      <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 reveal">
+        <div class="text-copperL font-display font-extrabold text-[13px] tracking-[.14em] mb-3">МЕТОД</div>
+        <p class="text-[14.5px] text-paper/70 leading-relaxed">Системный анализ: сначала причина, потом решение. Никаких изменений «для галочки».</p>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 reveal" style="--d:80ms">
+        <div class="text-copperL font-display font-extrabold text-[13px] tracking-[.14em] mb-3">ДАННЫЕ</div>
+        <p class="text-[14.5px] text-paper/70 leading-relaxed">Каждое решение проверяется показателем: что изменилось и как это отразилось на результате.</p>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 reveal" style="--d:160ms">
+        <div class="text-copperL font-display font-extrabold text-[13px] tracking-[.14em] mb-3">КОМАНДА</div>
+        <p class="text-[14.5px] text-paper/70 leading-relaxed">Внедрение вместе с людьми: процесс работает только тогда, когда им пользуются каждый день.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AUDIENCE ================= -->
+<section id="audience" class="relative py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-3xl mb-14">
+      <div class="flex items-center gap-3 mb-5 reveal">
+        <span class="w-8 h-px bg-copper"></span>
+        <span class="text-[12px] tracking-[.18em] uppercase text-copper font-semibold">06 — Аудитория</span>
+      </div>
+      <h2 class="font-display font-extrabold text-[32px] sm:text-[42px] lg:text-[50px] leading-[1.06] tracking-[-.02em] reveal" style="--d:80ms">Кому будет полезна моя экспертиза</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <article class="card group reveal overflow-hidden">
+        <div class="h-40 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80" alt="Собственники бизнеса" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+        </div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-[19px] mb-2">Собственникам бизнеса</h3>
+          <p class="text-[14.5px] leading-relaxed text-ink/60">Чтобы видеть реальную картину, управлять прибылью и не держать компанию «на себе».</p>
+        </div>
+      </article>
+
+      <article class="card group reveal" style="--d:80ms">
+        <div class="h-40 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=800&q=80" alt="Коммерческие директора" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+        </div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-[19px] mb-2">Коммерческим директорам</h3>
+          <p class="text-[14.5px] leading-relaxed text-ink/60">Чтобы воронка продаж была прозрачной, план выполнялся, а команда работала по единому процессу.</p>
+        </div>
+      </article>
+
+      <article class="card group reveal" style="--d:160ms">
+        <div class="h-40 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80" alt="Руководители закупок и логистики" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+        </div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-[19px] mb-2">Руководителям закупок и логистики</h3>
+          <p class="text-[14.5px] leading-relaxed text-ink/60">Чтобы сроки, остатки и себестоимость были под контролем, а процессы без «ручных» согласований.</p>
+        </div>
+      </article>
+
+      <article class="card group reveal" style="--d:0ms">
+        <div class="h-40 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" alt="Руководители проектов" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+        </div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-[19px] mb-2">Руководителям проектов</h3>
+          <p class="text-[14.5px] leading-relaxed text-ink/60">Чтобы сроки и бюджеты держались на регламентах и цифрах, а не на героических усилиях.</p>
+        </div>
+      </article>
+
+      <article class="card group reveal" style="--d:80ms">
+        <div class="h-40 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80" alt="Руководители подразделений" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+        </div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-[19px] mb-2">Руководителям подразделений</h3>
+          <p class="text-[14.5px] leading-relaxed text-ink/60">Чтобы зоны ответственности были разграничены, а результат измерялся показателями.</p>
+        </div>
+      </article>
+
+      <article class="card reveal flex flex-col justify-center" style="--d:160ms">
+        <div class="p-7">
+          <div class="w-12 h-12 rounded-xl bg-copper grid place-items-center mb-6">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-[19px] mb-2">Не нашли себя в списке?</h3>
+          <p class="text-[14.5px] leading-relaxed text-ink/60 mb-5">Опишите задачу — я отвечу, потребуется ли системный подход именно в вашем случае.</p>
+          <a href="#contacts" class="link-u text-copper font-semibold text-[14.5px]">Написать мне</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="relative py-20 lg:py-28 bg-white">
+  <div class="absolute inset-0 gridbg-light opacity-60"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div class="lg:col-span-5">
+        <div class="relative">
+          <div class="mask-rev rounded-[24px] overflow-hidden aspect-[4/5] max-w-[430px]">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="Работа с командой над бизнес-процессами" class="w-full h-full object-cover">
+          </div>
+          <div class="absolute -bottom-6 right-0 sm:right-6 lg:-right-4 bg-ink text-paper rounded-2xl p-5 w-[220px] shadow-2xl reveal" style="--d:300ms">
+            <div class="font-display font-extrabold text-[15px] mb-1.5">Практика</div>
+            <p class="text-[13px] text-paper/60 leading-relaxed">Торговые и строительные компании</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <div class="flex items-center gap-3 mb-5 reveal">
+          <span class="w-8 h-px bg-copper"></span>
+          <span class="text-[12px] tracking-[.18em] uppercase text-copper font-semibold">07 — Обо мне</span>
+        </div>
+        <h2 class="font-display font-extrabold text-[32px] sm:text-[42px] leading-[1.06] tracking-[-.02em] mb-6 reveal" style="--d:80ms">
+          Регина Уразова
+        </h2>
+        <p class="text-[16.5px] leading-relaxed text-ink/68 mb-5 reveal" style="--d:140ms">
+          Эксперт по оптимизации бизнес-процессов и управлению эффективностью. Практический опыт работы в торговых и строительных компаниях: от описания процессов и настройки учётных систем до внедрения системы показателей и сопровождения изменений.
+        </p>
+        <p class="text-[16.5px] leading-relaxed text-ink/68 mb-9 reveal" style="--d:200ms">
+          Я работаю не с абстрактными схемами, а с реальными процессами компании: где теряется маржа, где застревает заявка, где руководитель не получает вовремя достоверные цифры. Результат — работающая система, которой пользуются каждый день.
+        </p>
+
+        <div class="grid sm:grid-cols-3 gap-5">
+          <div class="border-l-2 border-copper pl-4 reveal" style="--d:0ms">
+            <div class="font-display font-bold text-[15px] mb-1">Погружение в контекст</div>
+            <p class="text-[13.5px] text-ink/55 leading-relaxed">Сначала разбираюсь в специфике отрасли и компании.</p>
+          </div>
+          <div class="border-l-2 border-copper pl-4 reveal" style="--d:80ms">
+            <div class="font-display font-bold text-[15px] mb-1">Измеримость</div>
+            <p class="text-[13.5px] text-ink/55 leading-relaxed">Договариваемся о критериях результата заранее.</p>
+          </div>
+          <div class="border-l-2 border-copper pl-4 reveal" style="--d:160ms">
+            <div class="font-display font-bold text-[15px] mb-1">Сопровождение</div>
+            <p class="text-[13.5px] text-ink/55 leading-relaxed">Остаюсь на этапе контроля и корректировки.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTS ================= -->
+<section id="contacts" class="relative py-20 lg:py-28 bg-ink text-paper overflow-hidden">
+  <div class="absolute inset-0 gridbg opacity-60"></div>
+  <div class="absolute -left-20 bottom-0 w-[380px] h-[380px] rounded-full border border-white/[.07]"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-2 gap-14 items-start">
+      <div>
+        <div class="flex items-center gap-3 mb-5 reveal">
+          <span class="w-8 h-px bg-copper"></span>
+          <span class="text-[12px] tracking-[.18em] uppercase text-copperL font-semibold">08 — Контакты</span>
+        </div>
+        <h2 class="font-display font-extrabold text-[32px] sm:text-[44px] leading-[1.05] tracking-[-.02em] mb-6 reveal" style="--d:80ms">
+          Обсудим, где<br>ваш бизнес теряет прибыль?
+        </h2>
+        <p class="text-[16.5px] leading-relaxed text-paper/60 max-w-lg mb-10 reveal" style="--d:150ms">
+          Напишите удобным способом. На первой встрече разберём текущую ситуацию и наметим, что можно улучшить в первую очередь.
+        </p>
+
+        <div class="space-y-3 max-w-lg">
+          <a href="tel:+79178736882" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[.03] hover:bg-white/[.07] hover:border-copper/40 p-5 transition-all duration-400 reveal">
+            <span class="w-11 h-11 rounded-xl bg-copper/15 text-copperL grid place-items-center shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            </span>
+            <span>
+              <span class="block text-[11.5px] uppercase tracking-[.14em] text-paper/40 mb-0.5">Телефон</span>
+              <span class="block font-display font-bold text-[17px]">+7 (917) 873-68-82</span>
+            </span>
+            <svg class="ml-auto text-paper/30 group-hover:text-copperL group-hover:translate-x-1 transition-all" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+
+          <a href="https://t.me/Reginskka" target="_blank" rel="noopener" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[.03] hover:bg-white/[.07] hover:border-copper/40 p-5 transition-all duration-400 reveal" style="--d:70ms">
+            <span class="w-11 h-11 rounded-xl bg-copper/15 text-copperL grid place-items-center shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 4.5 2.5 11.8l5.6 1.9 2.1 6.3 3-3.6 4.6 3.4z"/><path d="M8.1 13.7 21.5 4.5l-8.8 11.2"/></svg>
+            </span>
+            <span>
+              <span class="block text-[11.5px] uppercase tracking-[.14em] text-paper/40 mb-0.5">Telegram</span>
+              <span class="block font-display font-bold text-[17px]">@Reginskka</span>
+            </span>
+            <svg class="ml-auto text-paper/30 group-hover:text-copperL group-hover:translate-x-1 transition-all" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+
+          <a href="mailto:regina2286@mail.ru" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[.03] hover:bg-white/[.07] hover:border-copper/40 p-5 transition-all duration-400 reveal" style="--d:140ms">
+            <span class="w-11 h-11 rounded-xl bg-copper/15 text-copperL grid place-items-center shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6.5 9 6 9-6"/></svg>
+            </span>
+            <span>
+              <span class="block text-[11.5px] uppercase tracking-[.14em] text-paper/40 mb-0.5">Почта</span>
+              <span class="block font-display font-bold text-[17px] break-all">regina2286@mail.ru</span>
+            </span>
+            <svg class="ml-auto text-paper/30 group-hover:text-copperL group-hover:translate-x-1 transition-all" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[.03] p-5 reveal" style="--d:210ms">
+            <span class="w-11 h-11 rounded-xl bg-copper/15 text-copperL grid place-items-center shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10.5c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10.3" r="2.8"/></svg>
+            </span>
+            <span>
+              <span class="block text-[11.5px] uppercase tracking-[.14em] text-paper/40 mb-0.5">Город</span>
+              <span class="block font-display font-bold text-[17px]">Казань</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-[26px] border border-white/10 bg-white/[.035] p-7 sm:p-9 reveal" style="--d:120ms">
+        <h3 class="font-display font-bold text-[22px] mb-2">Написать о задаче</h3>
+        <p class="text-[14.5px] text-paper/55 leading-relaxed mb-7">Оставьте контакты — свяжусь с вами и предложу время для разговора.</p>
+        <form id="form" class="space-y-4" novalidate>
+          <div>
+            <label class="block text-[12px] uppercase tracking-[.13em] text-paper/45 mb-2" for="fname">Имя</label>
+            <input id="fname" required type="text" placeholder="Как к вам обращаться" class="w-full bg-ink2/70 border border-white/12 rounded-xl px-4 py-3.5 text-[15px] text-paper placeholder-paper/30 outline-none focus:border-copper transition-colors">
+          </div>
+          <div>
+            <label class="block text-[12px] uppercase tracking-[.13em] text-paper/45 mb-2" for="fcontact">Телефон или Telegram</label>
+            <input id="fcontact" required type="text" placeholder="+7 (___) ___-__-__ или @username" class="w-full bg-ink2/70 border border-white/12 rounded-xl px-4 py-3.5 text-[15px] text-paper placeholder-paper/30 outline-none focus:border-copper transition-colors">
+          </div>
+          <div>
+            <label class="block text-[12px] uppercase tracking-[.13em] text-paper/45 mb-2" for="fmsg">Задача</label>
+            <textarea id="fmsg" rows="4" placeholder="Коротко опишите, что происходит в бизнесе" class="w-full bg-ink2/70 border border-white/12 rounded-xl px-4 py-3.5 text-[15px] text-paper placeholder-paper/30 outline-none focus:border-copper transition-colors resize-none"></textarea>
+          </div>
+          <label class="flex items-start gap-3 text-[12.5px] text-paper/50 leading-relaxed cursor-pointer">
+            <input type="checkbox" id="agree" class="mt-0.5 w-4 h-4 accent-[#C0602B] shrink-0">
+            <span>Согласен(на) с <button type="button" class="underline hover:text-paper" data-modal="policy">политикой обработки персональных данных</button> и <button type="button" class="underline hover:text-paper" data-modal="terms">пользовательским соглашением</button></span>
+          </label>
+          <button type="submit" class="mag w-full bg-copper hover:bg-copperL text-white font-semibold py-4 rounded-xl transition-colors">Отправить заявку</button>
+          <p id="formMsg" class="text-[13.5px] text-mossL hidden">Спасибо! Заявка отправлена — свяжусь с вами в ближайшее время.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-ink2 text-paper/60 border-t border-white/8 pt-14 pb-8">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-white/8">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="w-10 h-10 rounded-xl bg-copper text-white font-display font-extrabold grid place-items-center text-sm">РУ</span>
+          <span class="font-display font-bold text-paper text-[16px]">Регина Уразова</span>
+        </div>
+        <p class="text-[14.5px] leading-relaxed max-w-sm">Эксперт по оптимизации бизнес-процессов и управлению эффективностью. Помогаю компаниям устранять потери, повышать управляемость и находить точки роста прибыли.</p>
+      </div>
+      <div class="md:col-span-3">
+        <div class="text-[12px] uppercase tracking-[.15em] text-paper/35 mb-4">Разделы</div>
+        <ul class="space-y-2.5 text-[14.5px]">
+          <li><a href="#benefits" class="link-u hover:text-paper transition-colors">Что получит ваш бизнес</a></li>
+          <li><a href="#beforeafter" class="link-u hover:text-paper transition-colors">До и После</a></li>
+          <li><a href="#directions" class="link-u hover:text-paper transition-colors">Направления работы</a></li>
+          <li><a href="#approach" class="link-u hover:text-paper transition-colors">Подход к работе</a></li>
+          <li><a href="#expertise" class="link-u hover:text-paper transition-colors">Экспертиза</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-4">
+        <div class="text-[12px] uppercase tracking-[.15em] text-paper/35 mb-4">Связаться</div>
+        <ul class="space-y-2.5 text-[14.5px]">
+          <li><a href="tel:+79178736882" class="link-u hover:text-paper transition-colors">+7 (917) 873-68-82</a></li>
+          <li><a href="https://t.me/Reginskka" target="_blank" rel="noopener" class="link-u hover:text-paper transition-colors">Telegram: @Reginskka</a></li>
+          <li><a href="mailto:regina2286@mail.ru" class="link-u hover:text-paper transition-colors break-all">regina2286@mail.ru</a></li>
+          <li>Казань</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pt-7 flex flex-col sm:flex-row gap-4 sm:items-center sm:justify-between text-[13px]">
+      <p>© <span id="year">2024</span> Регина Уразова, эксперт по оптимизации бизнес-процессов и управлению эффективностью.</p>
+      <div class="flex flex-wrap gap-6">
+        <button data-modal="policy" class="link-u hover:text-paper transition-colors">Политика обработки персональных данных</button>
+        <button data-modal="terms" class="link-u hover:text-paper transition-colors">Пользовательское соглашение</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MODAL ================= -->
+<div id="modal" class="fixed inset-0 z-[90] hidden items-center justify-center p-4">
+  <div class="absolute inset-0 bg-ink/75 backdrop-blur-sm" data-close></div>
+  <div class="relative bg-paper rounded-2xl max-w-2xl w-full max-h-[80vh] overflow-y-auto p-7 sm:p-9 shadow-2xl">
+    <button data-close class="absolute top-4 right-4 w-9 h-9 rounded-lg border border-ink/15 grid place-items-center hover:bg-ink hover:text-paper transition-colors" aria-label="Закрыть">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <h3 id="modalTitle" class="font-display font-extrabold text-[24px] mb-5 pr-10"></h3>
+    <div id="modalBody" class="text-[15px] leading-relaxed text-ink/70 space-y-4"></div>
+  </div>
+</div>
+
+<script>
+/* ---------------- Kinetic headline ---------------- */
+(function(){
+  function kinetic(el, text, startDelay){
+    el.innerHTML = text.split(' ').map((w,i)=>
+      `<span class="word"><span style="--wd:${startDelay + i*70}ms">${w}</span></span>`
+    ).join(' ');
+  }
+  kinetic(document.getElementById('kinetic1'), 'Системный подход', 120);
+  kinetic(document.getElementById('kinetic2'), 'к управляемому бизнесу', 400);
+})();
+
+/* ---------------- Reveal on scroll ---------------- */
+(function(){
+  const items = document.querySelectorAll('.reveal, .reveal-x, .mask-rev');
+  if(!('IntersectionObserver' in window)){ items.forEach(i=>i.classList.add('in')); return; }
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+  items.forEach(i=>io.observe(i));
+})();
+
+/* ---------------- Counters ---------------- */
+(function(){
+  const nums = document.querySelectorAll('[data-count]');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      const el = e.target, target = parseInt(el.dataset.count,10), suf = el.dataset.suffix || '';
+      const dur = 1400, t0 = performance.now();
+      function tick(t){
+        const p = Math.min(1,(t-t0)/dur), ease = 1-Math.pow(1-p,3);
+        el.textContent = Math.round(target*ease) + (p===1?suf:'');
+        if(p<1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+      io.unobserve(el);
+    });
+  },{threshold:.5});
+  nums.forEach(n=>io.observe(n));
+})();
+
+/* ---------------- Nav behaviour ---------------- */
+(function(){
+  const nav = document.getElementById('nav');
+  const nameEl = document.getElementById('navName');
+  const subEl = document.getElementById('navSub');
+  const prog = document.getElementById('prog');
+  const links = document.querySelectorAll('.navlink');
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('mobileMenu');
+  let open = false;
+
+  function setSolid(on){
+    nav.classList.toggle('bg-ink/92', on);
+    nav.classList.toggle('backdrop-blur-xl', on);
+    nav.classList.toggle('border-b', on);
+    nav.classList.toggle('border-white/10', on);
+  }
+  function onScroll(){
+    const y = window.scrollY;
+    setSolid(y > 40);
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.width = (h>0 ? (y/h)*100 : 0) + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  burger.addEventListener('click', ()=>{
+    open = !open;
+    menu.style.maxHeight = open ? menu.scrollHeight + 'px' : '0px';
+  });
+  document.querySelectorAll('.mob').forEach(a=>a.addEventListener('click',()=>{ open=false; menu.style.maxHeight='0px'; }));
+
+  // section highlight
+  const secs = ['benefits','beforeafter','directions','approach','expertise','about'].map(id=>document.getElementById(id)).filter(Boolean);
+  const map = {};
+  links.forEach(l=>{ map[l.getAttribute('href').slice(1)] = l; });
+  const so = new IntersectionObserver((es)=>{
+    es.forEach(e=>{
+      const l = map[e.target.id];
+      if(!l) return;
+      if(e.isIntersecting){
+        links.forEach(x=>{ x.classList.remove('text-paper'); x.classList.add('text-paper/75'); });
+        l.classList.add('text-paper'); l.classList.remove('text-paper/75');
+      }
+    });
+  },{threshold:.3});
+  secs.forEach(s=>so.observe(s));
+})();
+
+/* ---------------- Hero spotlight ---------------- */
+(function(){
+  const hero = document.querySelector('.hero');
+  if(!hero) return;
+  hero.addEventListener('mousemove', e=>{
+    const r = hero.getBoundingClientRect();
+    hero.style.setProperty('--mx', (e.clientX - r.left)+'px');
+    hero.style.setProperty('--my', (e.clientY - r.top)+'px');
+  });
+})();
+
+/* ---------------- Magnetic buttons ---------------- */
+(function(){
+  if(window.matchMedia('(pointer:coarse)').matches) return;
+  document.querySelectorAll('.mag').forEach(el=>{
+    el.addEventListener('mousemove', e=>{
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left - r.width/2)*.22;
+      const y = (e.clientY - r.top - r.height/2)*.32;
+      el.style.transform = `translate(${x}px, ${y}px)`;
+    });
+    el.addEventListener('mouseleave', ()=>{ el.style.transform = 'translate(0,0)'; });
+  });
+})();
+
+/* ---------------- Before / After slider ---------------- */
+(function(){
+  const ba = document.getElementById('ba');
+  if(!ba) return;
+  const handle = document.getElementById('baHandle');
+  let dragging = false;
+
+  function set(pct){
+    pct = Math.max(4, Math.min(96, pct));
+    ba.style.setProperty('--split', pct + '%');
+    handle.setAttribute('aria-valuenow', Math.round(pct));
+  }
+  function fromEvent(e){
+    const r = ba.getBoundingClientRect();
+    const x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
+    set((x / r.width) * 100);
+  }
+  function start(e){ dragging = true; ba.setPointerCapture && e.pointerId!=null && ba.setPointerCapture(e.pointerId); fromEvent(e); }
+  function move(e){ if(!dragging) return; fromEvent(e); }
+  function end(){ dragging = false; }
+
+  ba.addEventListener('pointerdown', start);
+  window.addEventListener('pointermove', move, {passive:true});
+  window.addEventListener('pointerup', end);
+  ba.addEventListener('pointerleave', ()=>{ if(!dragging) return; });
+
+  handle.addEventListener('keydown', e=>{
+    const cur = parseFloat(getComputedStyle(ba).getPropertyValue('--split')) || 50;
+    if(e.key === 'ArrowLeft'){ set(cur-4); e.preventDefault(); }
+    if(e.key === 'ArrowRight'){ set(cur+4); e.preventDefault(); }
+  });
+
+  // intro sweep when section appears
+  const io = new IntersectionObserver(es=>{
+    es.forEach(e=>{
+      if(!e.isIntersecting) return;
+      let p = 78, dir = -1, steps = 0;
+      const id = setInterval(()=>{
+        p += dir*1.6; steps++;
+        if(p < 46) dir = 1;
+        if(steps > 42){ clearInterval(id); set(50); return; }
+        set(p);
+      }, 16);
+      io.unobserve(e.target);
+    });
+  },{threshold:.4});
+  io.observe(ba);
+})();
+
+/* ---------------- Timeline progress + steps ---------------- */
+(function(){
+  const stepsWrap = document.getElementById('steps');
+  const line = document.getElementById('lineProgress');
+  if(!stepsWrap) return;
+  const steps = stepsWrap.querySelectorAll('.step');
+
+  const io = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('active'); });
+  },{threshold:.45, rootMargin:'-10% 0px -30% 0px'});
+  steps.forEach(s=>io.observe(s));
+
+  function onScroll(){
+    if(!line) return;
+    const r = stepsWrap.getBoundingClientRect();
+    const vh = window.innerHeight;
+    const start = vh * 0.82, end = vh * 0.18;
+    let p = (start - r.top) / (r.height + (start-end));
+    p = Math.max(0, Math.min(1, p));
+    line.setAttribute('stroke-dashoffset', String(100 - p*100));
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+})();
+
+/* ---------------- Modal ---------------- */
+(function(){
+  const modal = document.getElementById('modal');
+  const title = document.getElementById('modalTitle');
+  const body = document.getElementById('modalBody');
+  const content = {
+    policy: {
+      t: 'Политика обработки персональных данных',
+      b: `<p>Настоящая Политика определяет порядок обработки и защиты персональных данных пользователей сайта Регины Уразовой, передаваемых посредством форм обратной связи, а также по телефону и в мессенджерах.</p>
+          <p><strong>Какие данные собираются:</strong> имя, номер телефона, адрес электронной почты, имя в Telegram и иная информация, добровольно предоставляемная пользователем для связи по запросу.</p>
+          <p><strong>Цели обработки:</strong> ответ на обращение, консультирование по услугам, подготовка и согласование условий сотрудничества, исполнение требований законодательства.</p>
+          <p><strong>Правовое основание:</strong> согласие субъекта персональных данных, выраженное путём отправки заполненной формы или обращения.</p>
+          <p><strong>Срок хранения:</strong> данные хранятся не дольше, чем этого требует цель обработки, и удаляются по запросу пользователя.</p>
+          <p>Пользователь вправе отозвать согласие на обработку персональных данных в любой момент, направив запрос на <a class="text-copper underline" href="mailto:regina2286@mail.ru">regina2286@mail.ru</a>.</p>
+          <p>Передача данных третьим лицам не осуществляется, за исключением случаев, прямо предусмотренных законодательством Российской Федерации.</p>`
+    },
+    terms: {
+      t: 'Пользовательское соглашение',
+      b: `<p>Используя данный сайт, пользователь подтверждает, что ознакомился с условиями Соглашения и принимает их в полном объёме.</p>
+          <p><strong>Информационный характер материалов.</strong> Содержимое сайта носит справочный характер и не является публичной офертой. Окончательные условия сотрудничества определяются отдельным договором.</p>
+          <p><strong>Интеллектуальная собственность.</strong> Тексты, структура и оформление сайта принадлежат Регине Уразовой. Копирование и размещение материалов без письменного разрешения не допускается.</p>
+          <p><strong>Ограничение ответственности.</strong> Результаты внедрения зависят от множества факторов, включая исходное состояние процессов и готовность команды. Конкретные показатели эффективности в каждом случае определяются индивидуально.</p>
+          <p><strong>Связь.</strong> По вопросам, связанным с работой сайта и Соглашением, можно обратиться по телефону +7 (917) 873-68-82 или по адресу <a class="text-copper underline" href="mailto:regina2286@mail.ru">regina2286@mail.ru</a>.</p>`
+    }
+  };
+
+  function open(key){
+    const c = content[key]; if(!c) return;
+    title.textContent = c.t; body.innerHTML = c.b;
+    modal.classList.remove('hidden'); modal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  }
+  function close(){
+    modal.classList.add('hidden'); modal.classList.remove('flex');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-modal]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.modal)));
+  modal.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',close));
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape') close(); });
+})();
+
+/* ---------------- Form ---------------- */
+(function(){
+  const form = document.getElementById('form');
+  if(!form) return;
+  form.addEventListener('submit', e=>{
+    e.preventDefault();
+    const name = document.getElementById('fname');
+    const contact = document.getElementById('fcontact');
+    const agree = document.getElementById('agree');
+    let ok = true;
+    [name, contact].forEach(f=>{
+      if(!f.value.trim()){ f.classList.add('border-copper'); f.style.borderColor = '#C0602B'; ok = false; }
+      else { f.style.borderColor = ''; }
+    });
+    if(!agree.checked){ ok = false; agree.parentElement.classList.add('text-copperL'); setTimeout(()=>agree.parentElement.classList.remove('text-copperL'),1800); }
+    if(!ok) return;
+    const msg = document.getElementById('formMsg');
+    msg.classList.remove('hidden');
+    form.querySelector('button[type=submit]').textContent = 'Заявка отправлена';
+    setTimeout(()=>{ form.reset(); }, 400);
+  });
+})();
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
